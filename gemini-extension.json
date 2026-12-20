@@ -1,0 +1,12 @@
+{
+  "name": "allgas",
+  "version": "3.1.0",
+  "description": "Voice and chat agents, calls, CRM and inbox, set up and run from Gemini CLI. OAuth sign-in.",
+  "mcpServers": {
+    "allgas": {
+      "httpUrl": "https://mcp.allgas.ai/mcp",
+      "timeout": 60000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

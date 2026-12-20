@@ -1,0 +1,4 @@
+description = "Get a quick tour of your allgas workspace"
+prompt = """
+Use the allgas MCP server. Call whats_new and get_workspace_map, then give me a short summary of my allgas workspace: my agents, recent calls and campaigns, open follow-ups, and anything waiting for approval. End with three things I could ask you to do next.
+"""
