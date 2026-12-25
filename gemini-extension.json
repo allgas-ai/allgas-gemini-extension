@@ -1,6 +1,6 @@
 {
   "name": "allgas",
-  "version": "3.1.0",
+  "version": "3.5.0",
   "description": "Voice and chat agents, calls, CRM and inbox, set up and run from Gemini CLI. OAuth sign-in.",
   "mcpServers": {
     "allgas": {
